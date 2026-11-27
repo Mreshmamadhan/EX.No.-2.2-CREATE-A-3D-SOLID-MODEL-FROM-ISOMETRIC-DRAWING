@@ -47,8 +47,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
  7. extrude the top part
   * Extrude the rectangular part of -10mm
   * Then extrude the circle of 30 diameter upto 10mm
-### RESULT:
-Thus, the 3D model is created from given isometric drawing
+<img width="732" height="712" alt="image" src="https://github.com/user-attachments/assets/ca3657bb-abc9-4cc9-a737-6c6a5482160a" />
+
 
 
 
@@ -66,6 +66,8 @@ Thus, the 3D model is created from given isometric drawing
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
 Output:
+<img width="1180" height="837" alt="image" src="https://github.com/user-attachments/assets/0e06e78c-0251-455c-b38d-a47518c62142" />
+
 
 ## RESULT: 
 Thus, the 3D model is created from given isometric drawing.
